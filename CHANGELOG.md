@@ -32,6 +32,7 @@ Changes that are not related to specific components
 #### Fixed
 
 - [Fieldset, SelectionGroup] The assistive text, and the error text in SelectionGroup, are linked to the fieldset with `aria-describedby`, so screen readers read them when the user enters the group.
+- [StepByStep] Screen readers read the step number of a numbered step by step at the start of the step instead of after its content.
 
 ### Core
 
@@ -57,6 +58,7 @@ Changes that are not related to specific components
 - [NumberInput, PasswordInput, PhoneInput] The invalid and success Storybook examples have the `hds-text-input--invalid` and `hds-text-input--success` classes, so the input border shows the state.
 - [Fieldset, SelectionGroup] The Storybook examples link the assistive and error texts to the fieldset with `aria-describedby`, and each story has its own input ids.
 - [Fieldset] The Storybook example's first name input no longer has an empty `aria-labelledby` attribute.
+- [StepByStep] The step marker and number are drawn with `:before` and the connecting line with `:after`, so screen readers read the step number of a numbered step by step at the start of the step instead of after its content.
 
 ### Documentation
 
@@ -82,6 +84,7 @@ Changes that are not related to specific components
 - [Fieldset, SelectionGroup] The core HTML examples link the assistive text to the fieldset with `aria-describedby`.
 - [PhoneInput] The usage example has an `id`, so its label is linked to the input with the `for` attribute.
 - [Tabs] Selecting a page tab, such as Usage or Code, keeps the keyboard focus on the selected tab and keeps the scroll position after the new page has loaded, instead of moving them to the top of the page.
+- [Front page] The structure graph is a plain image, not a link to the image file.
 
 ### Figma
 
